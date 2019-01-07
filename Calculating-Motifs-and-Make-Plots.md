@@ -21,3 +21,7 @@ This is what the template figure looks like:
 This svg file can be found in the media folder.
 
 Then I convert every Matlab figure file into a png one at a time. I then open up each figure and cut out the topographic map and place it at the right place in the svg figure on inkscape. I also make sure they are all X and Y aligned.
+
+This is what the end result should look like:
+
+![](https://github.com/BIAPT/EEGMotifs/blob/master/media/MDFA05_dpli_frequency_alpha.png)
